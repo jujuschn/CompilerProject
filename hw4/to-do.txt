@@ -1,0 +1,2 @@
+- for cmp_stmt, in if_else, we extend the context by both blocks ie
+ the if and else block and return the fully extended context

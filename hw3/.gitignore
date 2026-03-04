@@ -1,0 +1,40 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OCaml / ocamlbuild / dune artifacts
+_build/
+# Compiled units & metadata
+*.cm[aioxst]
+*.cmxa
+*.cmt
+*.cmti
+*.annot
+
+# C/LLVM build byproducts
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+*.out
+*.exe
+*.log
+
+# Menhir / parser generator noise
+*.automaton
+*.conflicts
+*.messages
+*.output
+
+# Ocamlbuild dependency files
+*.ml.depends
+*.mli.depends
+*.depends
+
+# Project-level binaries that ocamlbuild may drop in the root
+/main.native
+/main.byte
